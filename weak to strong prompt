@@ -1,0 +1,58 @@
+# DBMS Normalization – Weak Prompt vs Strong Prompt
+
+## 1. Introduction
+A prompt is an instruction given to an AI tool to get a response. A weak prompt gives unclear instructions, whereas a strong prompt gives clear and detailed instructions.
+
+## 2. Weak Prompt
+
+**Prompt:**
+
+Explain DBMS Normalization.
+
+**Problems:**
+- No specific role.
+- No detailed task.
+- No content requirements.
+- No output format.
+- No limitations.
+
+## 3. Strong Prompt
+
+**Role:** Act as an experienced DBMS teacher.
+
+**Task:** Explain DBMS Normalization to a beginner.
+
+**Content:**
+- Definition of Normalization.
+- Importance of Normalization.
+- Types: 1NF, 2NF, 3NF and BCNF.
+- Advantages and disadvantages.
+- Simple examples.
+
+**Format:**
+- Use clear headings.
+- Include bullet points.
+- Use comparison tables.
+- Provide step-by-step examples.
+
+**Limits:**
+- Use simple English.
+- Avoid complicated technical terms.
+- Keep the explanation concise.
+- Make it suitable for first-year engineering students.
+
+## 4. Difference Between Weak and Strong Prompts
+
+| Weak Prompt | Strong Prompt |
+|---|---|
+| Unclear instructions | Clear instructions |
+| No role | Specific role |
+| Less information | Detailed content |
+| No format | Organized format |
+| No limits | Clear limitations |
+
+## 5. Conclusion
+
+A weak prompt produces a general response, while a strong prompt helps AI generate a more relevant, clear and useful response.
+
+**Key Point:** Role + Task + Content + Format + Limits = Strong Prompt.
